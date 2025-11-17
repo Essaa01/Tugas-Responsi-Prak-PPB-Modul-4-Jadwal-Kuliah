@@ -1,0 +1,8 @@
+/* src/index.css */
+@import "tailwindcss";
+
+body {
+  font-family: 'Inter', sans-serif;
+  /* Latar belakang abu-abu modern */
+  background-color: #f3f4f6; 
+}
